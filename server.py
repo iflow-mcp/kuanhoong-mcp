@@ -48,9 +48,9 @@ def parse_args():
     )
     return parser.parse_args()
 
-if __name__ == "__main__":
-
+def main():
     args = parse_args()
-
     remote_server.run(transport="http", port=4200) if args.transport == "http" else local_server.run(transport="stdio")
 
+if __name__ == "__main__":
+    main()

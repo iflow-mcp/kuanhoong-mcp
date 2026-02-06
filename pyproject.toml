@@ -1,6 +1,9 @@
-    [project]
-    name = "mcp-server"
-    version = "0.1.0"
+[project]
+name = "iflow-mcp_kuanhoong-mcp-server"
+version = "0.1.0"
 dependencies = [
     "fastmcp>=2.13.0.1",
 ]
+
+[project.scripts]
+mcp-server = "server:main"
